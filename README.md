@@ -159,26 +159,6 @@ Battery Electric Vehicles account for the majority of EVs in the dataset.
 ### State-wise Adoption Patterns
 
 Certain states have significantly higher EV adoption compared to others.
-
----
-
-# Project Structure
-
-```
-Electric-Vehicle-Data-Analysis
-│
-├── data
-│   └── ev_dataset.csv
-│
-├── dashboard
-│   └── tableau_dashboard.twbx
-│
-├── images
-│   └── dashboard.png
-│
-└── README.md
-```
-
 ---
 
 # Future Improvements
